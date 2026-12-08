@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LSWHJEV4P2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-LSWHJEV4P2');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winter Teenage Cup – Season 4 | United Football Academy</title>
+    <meta name="description" content="Winter Teenage Cup Season 4 at United Football Academy on 2nd January 2027. 6+4 League + Knockout format for Boys (U-12, U-14, U-18) and Girls (U-18 Free Entry, 4 Slots). Last date to register: 30th December.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/ufa-logo.png">
+
+    <style>
+        .event-hero-banner {
+            position: relative;
+            width: 100%;
+            max-width: 560px;
+            margin: 0 auto 35px;
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+        }
+        .event-hero-banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .event-grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        @media (max-width: 768px) {
+            .event-grid-2 { grid-template-columns: 1fr; }
+        }
+
+        .event-info-block {
+            background: rgba(0, 0, 0, 0.22);
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border);
+            transition: var(--transition);
+        }
+        .event-info-block:hover {
+            border-color: rgba(0, 242, 254, 0.3);
+            transform: translateY(-3px);
+        }
+        .event-info-block h4 {
+            color: var(--accent-primary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.1rem;
+        }
+        .event-info-block p,
+        .event-info-block li {
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+        .event-info-block ul {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+        }
+        .event-info-block li {
+            margin-bottom: 6px;
+        }
+        .event-info-block strong {
+            color: var(--text-main);
+        }
+
+        .fee-highlight {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--accent-secondary), var(--accent-primary));
+            color: #000;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 1rem;
+        }
+        .saver-badge {
+            display: inline-block;
+            background: rgba(255, 215, 0, 0.16);
+            color: #ffd700;
+            border: 1px solid rgba(255, 215, 0, 0.45);
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-top: 8px;
+        }
+        .free-badge {
+            display: inline-block;
+            background: linear-gradient(90deg, #2ed573, #7bed9f);
+            color: #000;
+            font-weight: 700;
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        .awards-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+        }
+        @media (max-width: 768px) {
+            .awards-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 480px) {
+            .awards-grid { grid-template-columns: 1fr; }
+        }
+        .award-pill {
+            background: rgba(255, 215, 0, 0.06);
+            border: 1px solid rgba(255, 215, 0, 0.25);
+            border-radius: 12px;
+            padding: 18px 14px;
+            text-align: center;
+        }
+        .award-pill .award-emoji {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 8px;
+        }
+        .award-pill span {
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .rules-box {
+            margin-top: 25px;
+            padding: 25px;
+            background: rgba(255, 71, 87, 0.07);
+            border: 1px solid rgba(255, 71, 87, 0.28);
+            border-radius: 12px;
+        }
+        .rules-box h4 {
+            color: #ff6b81;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.15rem;
+        }
+        .rules-box ul {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+        }
+        .rules-box li {
+            color: var(--text-muted);
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        .rules-box li strong {
+            color: var(--text-main);
+        }
+
+        .notes-box {
+            margin-top: 20px;
+            padding: 25px;
+            background: rgba(0, 242, 254, 0.05);
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            border-radius: 12px;
+        }
+        .notes-box h4 {
+            color: var(--accent-secondary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.15rem;
+        }
+        .notes-box ul {
+            padding-left: 20px;
+            margin: 0;
+            color: var(--text-muted);
+            line-height: 1.75;
+        }
+        .notes-box li {
+            margin-bottom: 6px;
+        }
+
+        .event-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+        .poster-card {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .poster-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(0, 242, 254, 0.4);
+        }
+        .poster-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .poster-caption {
+            padding: 12px 15px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            text-align: center;
+            border-top: 1px solid var(--glass-border);
+        }
+        .poster-caption strong {
+            color: var(--text-main);
+        }
+
+        .cta-banner {
+            background: linear-gradient(135deg, rgba(0, 242, 254, 0.1), rgba(79, 172, 254, 0.1));
+            border: 1px solid rgba(0, 242, 254, 0.35);
+            border-radius: 16px;
+            padding: 32px 28px;
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body class="dark-theme">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="glass-nav">
+        <div class="nav-container">
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <a href="index.html" class="logo"><img src="images/ufa-logo.png" alt="UFA Logo">UNITED<span>FC</span></a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-links">Home</a></li>
+                <li><a href="programs.html" class="nav-links">Program/Courses</a></li>
+                <li><a href="notices.html" class="nav-links active-link">Notice</a></li>
+                <li><a href="tournaments.html" class="nav-links">Tournaments</a></li>
+                <li><a href="student.html" class="nav-links">Student Section</a></li>
+                <li><a href="contact.html" class="nav-btn">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1 class="page-title"><span class="gradient-text">Winter Teenage Cup</span></h1>
+        <p class="page-desc">Season 4 · 2nd January 2027 · United Football Academy</p>
+    </div>
+
+    <section class="programs">
+        <div class="section-container">
+            <!-- Tabs -->
+            <div class="tabs-container reveal">
+                <button class="tab-btn active" data-tab="tab-info">Tournament Info</button>
+                <button class="tab-btn" data-tab="tab-rules">Rules &amp; Format</button>
+                <button class="tab-btn" data-tab="tab-posters">All Posters &amp; Register</button>
+            </div>
+
+            <!-- Info Tab -->
+            <div id="tab-info" class="tab-content active">
+                <div class="event-hero-banner reveal">
+                    <img src="winter/winter-1.png" alt="Winter Teenage Cup Season 4 Official Poster">
+                </div>
+
+                <div class="glass-card reveal" style="padding: 40px; max-width: 920px; margin: 0 auto 30px;">
+                    <div style="text-align: center; margin-bottom: 25px;">
+                        <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px;">
+                            <div class="notice-meta" style="display: inline-block;">Tournament · Season 4</div>
+                            <span style="background: rgba(46, 213, 115, 0.16); color: #2ed573; border: 1px solid rgba(46, 213, 115, 0.4); padding: 4px 14px; border-radius: 20px; font-weight: 700; font-size: 0.82rem; text-transform: uppercase;">Registrations Open</span>
+                        </div>
+                        <h2 style="font-size: 2.2rem; color: var(--text-main); margin-bottom: 12px;">⚽ WINTER TEENAGE CUP – Season 4</h2>
+                        <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.75; max-width: 700px; margin: 0 auto;">
+                            Get ready for Aligarh's premier winter 6v6 youth football tournament! Compete in League + Knockout action at <strong style="color: var(--text-main);">United Football Academy</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Highlight CTA -->
+                    <div class="cta-banner" style="margin-top: 0; margin-bottom: 30px;">
+                        <p style="color: #ffd700; font-weight: 700; font-size: 1rem; margin-bottom: 8px;">
+                            ⚡ Super Saver Offer: ₹200 OFF if registered before 25th December!
+                        </p>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px;">
+                            Last Date to Register: <strong style="color: var(--text-main);">30th December</strong> · Girls U-18: <strong style="color: #2ed573;">No Entry Fee (Only 4 Slots, First Come First Served)</strong>
+                        </p>
+                        <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                            <a href="https://forms.gle/TUiq9gaaPuxZ4KGs9" target="_blank" rel="noopener noreferrer" class="btn primary-btn large-btn">
+                                Register Team Now →
+                            </a>
+                            <a href="tel:+918791393986" class="btn secondary-btn large-btn">
+                                📞 Assistance: 8791393986
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="event-grid-2">
+                        <div class="event-info-block">
+                            <h4><span>📅</span> Tournament Dates &amp; Deadlines</h4>
+                            <ul>
+                                <li><strong>Tournament Date:</strong> 2nd January 2027</li>
+                                <li><strong>Super Saver Offer:</strong> Before 25th December (₹200 OFF)</li>
+                                <li><strong>Last Date to Register:</strong> 30th December</li>
+                            </ul>
+                        </div>
+
+                        <div class="event-info-block">
+                            <h4><span>📍</span> Venue &amp; Assistance</h4>
+                            <ul>
+                                <li><strong>Venue:</strong> United Football Academy (UFA Ground)</li>
+                                <li><strong>For Assistance:</strong> <a href="tel:+918791393986" style="color: var(--accent-secondary); font-weight: 600;">8791393986</a></li>
+                                <li><strong>Official Drink Partner:</strong> Ferrera</li>
+                            </ul>
+                        </div>
+
+                        <div class="event-info-block">
+                            <h4><span>📝</span> Tournament Format</h4>
+                            <ul>
+                                <li>• <strong>League + Knockout Format</strong></li>
+                                <li>• <strong>Team Squad:</strong> 6 players on field + 4 substitutes</li>
+                                <li>• <strong>Substitutions:</strong> Rolling substitutions allowed</li>
+                            </ul>
+                        </div>
+
+                        <div class="event-info-block">
+                            <h4><span>💰</span> Entry Fees</h4>
+                            <p style="margin-bottom: 10px;">
+                                <span class="fee-highlight">₹1800 per team</span><br>
+                                <span class="saver-badge">Super Saver: ₹200 OFF before 25th Dec (₹1600)</span>
+                            </p>
+                            <p style="margin: 0; font-size: 0.92rem;">
+                                <span class="free-badge">Girls U-18: NO ENTRY FEE</span>
+                            </p>
+                        </div>
+
+                        <div class="event-info-block">
+                            <h4><span>🎯</span> Boys Age Categories</h4>
+                            <ul>
+                                <li>• <strong>Under 12:</strong> Born in 2015 or later</li>
+                                <li>• <strong>Under 14:</strong> Born in 2013 or later</li>
+                                <li>• <strong>Under 18:</strong> Born in 2009 or later</li>
+                            </ul>
+                        </div>
+
+                        <div class="event-info-block" style="border-color: rgba(46, 213, 115, 0.35);">
+                            <h4><span>⚽</span> Girls Category</h4>
+                            <ul>
+                                <li>• <strong>Under 18:</strong> Born in 2009 or later</li>
+                                <li>• <strong>Slots:</strong> Only 4 slots (first come, first served)</li>
+                                <li>• <strong>Entry Fee:</strong> <strong style="color: #2ed573;">No entry fee (FREE)</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Prizes & Awards -->
+                    <div style="margin-top: 30px;">
+                        <h3 style="text-align: center; font-size: 1.5rem; margin-bottom: 10px;">🏆 Prizes &amp; <span class="gradient-text">Individual Awards</span></h3>
+                        <div class="awards-grid">
+                            <div class="award-pill">
+                                <span class="award-emoji">🥇</span>
+                                <span>Player of the Tournament</span>
+                            </div>
+                            <div class="award-pill">
+                                <span class="award-emoji">🥅</span>
+                                <span>Best Goalkeeper</span>
+                            </div>
+                            <div class="award-pill">
+                                <span class="award-emoji">🎯</span>
+                                <span>Top Scorer</span>
+                            </div>
+                            <div class="award-pill">
+                                <span class="award-emoji">🏅</span>
+                                <span>Medals / Trophies</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rules & Regulations -->
+                    <div class="rules-box">
+                        <h4><span>📝</span> Rules &amp; Regulations</h4>
+                        <ul>
+                            <li>🔁 <strong>Player Changes:</strong> After team registration, any addition / removal / replacement will be charged <strong>₹300 per player</strong>.</li>
+                            <li>⚠️ <strong>Objection Rule:</strong> Any match-related objection must be submitted within <strong>2 hours</strong> after the match ends.</li>
+                            <li>⏱ <strong>Match Duration:</strong> League Matches → <strong>15 – 2 – 15</strong> &nbsp;|&nbsp; Semi Finals &amp; Final → <strong>20 – 3 – 20</strong></li>
+                        </ul>
+                    </div>
+
+                    <!-- Additional Notes -->
+                    <div class="notes-box">
+                        <h4><span>❗</span> Additional Notes</h4>
+                        <ul>
+                            <li>Fixtures &amp; schedules will be shared after registration closes.</li>
+                            <li>Team must report <strong>30 minutes</strong> before match time to avoid walkover.</li>
+                            <li>ID and age verification may be required.</li>
+                            <li>📌 <strong>Declaration:</strong> By submitting the registration form, the team confirms that all information provided is correct and agrees to abide by tournament rules.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Poster Gallery -->
+                <div class="glass-card reveal" style="padding: 40px; max-width: 920px; margin: 0 auto 30px;">
+                    <h3 style="text-align: center; font-size: 1.6rem; margin-bottom: 8px;">Official <span class="gradient-text">Tournament Posters</span></h3>
+                    <p style="text-align: center; color: var(--text-muted); margin-bottom: 10px;">All official announcements for Winter Teenage Cup – Season 4</p>
+                    <div class="event-gallery">
+                        <div class="poster-card">
+                            <img src="winter/winter-1.png" alt="Winter Teenage Cup Season 4 Cover Poster">
+                            <div class="poster-caption"><strong>Season 4 Official Cover</strong></div>
+                        </div>
+                        <div class="poster-card">
+                            <img src="winter/winter-2.png" alt="6v6 Tournament Format - 6 Onfield + 4 Substitutes">
+                            <div class="poster-caption"><strong>6v6 Format</strong> · 6+4 Rolling Subs</div>
+                        </div>
+                        <div class="poster-card">
+                            <img src="winter/winter-3.png" alt="Age Categories for Boys and Girls">
+                            <div class="poster-caption"><strong>Age Categories</strong> · Boys &amp; Girls</div>
+                        </div>
+                        <div class="poster-card">
+                            <img src="winter/winter-4.png" alt="Registration Deadlines and Entry Fee">
+                            <div class="poster-caption"><strong>Deadlines &amp; Entry Fees</strong></div>
+                        </div>
+                        <div class="poster-card">
+                            <img src="winter/winter-5.png" alt="Tournament Date 2nd January 2027 and Venue">
+                            <div class="poster-caption"><strong>Date &amp; Venue</strong> · 2nd Jan 2027</div>
+                        </div>
+                        <div class="poster-card">
+                            <img src="winter/winter-6.png" alt="Official Drink Sponsor Ferrera">
+                            <div class="poster-caption"><strong>Official Drink Sponsor</strong> · Ferrera</div>
+                        </div>
+                        <div class="poster-card">
+                            <img src="winter/winter-7.png" alt="Scan QR Code to Register">
+                            <div class="poster-caption"><strong>Scan to Register</strong> · UFA Ground</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rules & Format Tab -->
+            <div id="tab-rules" class="tab-content">
+                <div class="glass-card reveal" style="padding: 40px; max-width: 920px; margin: 0 auto 30px;">
+                    <div style="text-align: center; margin-bottom: 25px;">
+                        <span style="font-size: 3rem;">📋</span>
+                        <h2 style="font-size: 2rem; color: var(--text-main); margin-top: 10px;">Rules, Format &amp; Match Duration</h2>
+                    </div>
+
+                    <div class="event-grid-2">
+                        <div class="event-info-block">
+                            <h4><span>📝</span> Tournament Format</h4>
+                            <ul>
+                                <li>• League + Knockout Format</li>
+                                <li>• 6 players on field + 4 substitutes</li>
+                                <li>• Rolling substitutions allowed</li>
+                            </ul>
+                        </div>
+                        <div class="event-info-block">
+                            <h4><span>⏱</span> Match Duration</h4>
+                            <ul>
+                                <li>• <strong>League Matches:</strong> 15 – 2 – 15 mins</li>
+                                <li>• <strong>Semi Finals &amp; Final:</strong> 20 – 3 – 20 mins</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="rules-box">
+                        <h4><span>📝</span> Official Rules &amp; Regulations</h4>
+                        <ul>
+                            <li>🔁 <strong>Player Changes:</strong> After team registration, any addition / removal / replacement will be charged <strong>₹300 per player</strong>.</li>
+                            <li>⚠️ <strong>Objection Rule:</strong> Any match-related objection must be submitted within <strong>2 hours</strong> after the match ends.</li>
+                        </ul>
+                    </div>
+
+                    <div class="notes-box">
+                        <h4><span>❗</span> Additional Notes</h4>
+                        <ul>
+                            <li>Fixtures &amp; schedules will be shared after registration closes.</li>
+                            <li>Team must report 30 minutes before match time to avoid walkover.</li>
+                            <li>ID and age verification may be required.</li>
+                            <li>📌 By submitting the registration form, the team confirms that all information provided is correct and agrees to abide by tournament rules.</li>
+                        </ul>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 30px;">
+                        <a href="https://forms.gle/TUiq9gaaPuxZ4KGs9" target="_blank" rel="noopener noreferrer" class="btn primary-btn large-btn">
+                            Register Your Team →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Posters & Register Tab -->
+            <div id="tab-posters" class="tab-content">
+                <div class="glass-card reveal" style="padding: 40px; max-width: 920px; margin: 0 auto 30px;">
+                    <div style="text-align: center; margin-bottom: 25px;">
+                        <span style="font-size: 3rem;">📝</span>
+                        <h2 style="font-size: 2rem; color: var(--text-main); margin-top: 10px;">Team Registration</h2>
+                        <p style="color: var(--text-muted); margin-top: 8px;">Register before <strong>25th December</strong> for the ₹200 Super Saver discount. Final deadline: <strong>30th December</strong>.</p>
+                    </div>
+
+                    <div style="max-width: 360px; margin: 0 auto 25px;">
+                        <div class="poster-card">
+                            <img src="winter/winter-7.png" alt="Winter Teenage Cup Season 4 Registration QR Code">
+                        </div>
+                    </div>
+
+                    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                        <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+                            <a href="https://forms.gle/TUiq9gaaPuxZ4KGs9" target="_blank" rel="noopener noreferrer" class="btn primary-btn large-btn">
+                                Open Official Registration Form →
+                            </a>
+                            <a href="https://wa.me/918791393986" target="_blank" rel="noopener noreferrer" class="btn secondary-btn large-btn">
+                                WhatsApp: 8791393986
+                            </a>
+                        </div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">
+                            Need an official team sheet PDF? Use the <a href="tournaments.html" style="color: var(--accent-secondary); text-decoration: underline;">Tournaments Team Registration</a> tool.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="notices.html" class="btn secondary-btn" style="padding: 12px 25px;">&larr; Back to Notice Board</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><img src="images/ufa-logo.png" alt="UFA Logo">UNITED<span>FC</span></a>
+                <p>Creating skilled players who embody sportsmanship and teamwork.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Important Links</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="notices.html">Career</a></li>
+                    <li><a href="contact.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://wa.me/918791393986" target="_blank" aria-label="WhatsApp">WA</a>
+                    <a href="https://www.instagram.com/unitedfootballacademy00/" target="_blank" aria-label="Instagram">IG</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 United Football Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918791393986" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+        <img src="images/WhatsApp.svg" alt="WhatsApp Icon" class="whatsapp-icon">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
